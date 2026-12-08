@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "downloadUrl": "https://www.mediafire.com/file/sdnzhojggcl4w69/app-release.apk/file",
-  "message": "A new version is available.",
+  "version": "1.2.0",
+  "downloadUrl": "https://github.com/gagan22-22/ShopBilling/releases/latest/download/app-release.apk",
+  "message": "New: login, sales reports and labelled fields.",
   "mandatory": false
 }

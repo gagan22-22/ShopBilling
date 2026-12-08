@@ -40,3 +40,11 @@ jobs:
         with:
           name: my-app-apk
           path: ShopInventory/android/app/build/outputs/apk/release/app-release.apk
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ github.run_number }}
+          name: Build ${{ github.run_number }}
+          make_latest: true
+          files: ShopInventory/android/app/build/outputs/apk/release/app-release.apk
